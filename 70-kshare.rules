@@ -1,0 +1,2 @@
+# Horion HG-2S (KShare) wireless presentation dongle: let the logged-in user use it
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="022b", ATTRS{idProduct}=="3001", MODE="0660", TAG+="uaccess"

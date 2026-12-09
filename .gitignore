@@ -1,0 +1,5 @@
+/kshare
+/pkgbuild/
+/src/
+/pkg/
+*.pkg.tar.zst

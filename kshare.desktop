@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=KShare
+GenericName=Wireless screen sharing
+Comment=Share your screen through the Horion HG-2S (KShare) dongle
+Exec=kshare
+Icon=video-display
+Terminal=true
+Categories=Utility;AudioVideo;
+Keywords=kshare;hg-2s;horion;cast;present;
